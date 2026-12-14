@@ -11,6 +11,7 @@
 - 📃 [License](License)
 - ⚖️ [Terms of Service](Terms-of-Service)
 - 📦 [Third-Party Licenses](Third-Party-Licenses)
+- 🔒 [Privacy Policy](Privacy-Policy)
 
 ### 👥 Community
 - [Telegram](https://t.me/game24x)
