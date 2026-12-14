@@ -15,7 +15,7 @@ Check your PC first: [Minimum System Requirements](Minimum-System-Requirements).
 
 - The app opens on **Home**, with your playlists and Settings.
 - A first-run dialog invites you to join our
-  [Telegram](https://t.me/game24x) — you can close it; it will not
+  [Telegram](https://t.me/hex_bhai) — you can close it; it will not
   appear again.
 
 ## 3. Watch something
