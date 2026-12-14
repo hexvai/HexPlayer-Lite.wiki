@@ -1,6 +1,6 @@
 # Getting Started
 
-HexPlayer Lite is a Windows video player for local files and IPTV
+HexPlayer Lite is a Windows, Linux and macOS video player for local files and IPTV
 streams. It includes **no channels or content** — you add your own
 playlists and accounts.
 

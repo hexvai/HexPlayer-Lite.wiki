@@ -1,7 +1,7 @@
 # HexPlayer Lite Wiki
 
 Welcome to the **HexPlayer Lite** documentation — a clean, lightweight
-video player for Windows.
+video player for Windows, Linux and macOS.
 
 ## 🚀 Getting Started
 

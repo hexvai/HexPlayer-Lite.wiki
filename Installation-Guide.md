@@ -2,7 +2,7 @@
 
 ## Download
 
-Get **`HexPlayer_1.0.0_x64-setup.exe`** from the
+Get your platform's installer from the
 [latest release](https://github.com/hexvai/HexPlayer-Lite/releases/latest).
 
 ## Install
@@ -15,10 +15,20 @@ Get **`HexPlayer_1.0.0_x64-setup.exe`** from the
    installs for your user account.
 4. Launch **HexPlayer** from the Start menu or desktop shortcut.
 
+## Linux
+
+Make the AppImage executable (`chmod +x`) or install the .deb.
+FFmpeg compatibility: `sudo apt install ffmpeg`.
+
+## macOS
+
+Open the DMG and drag HexPlayer to Applications. The app is not
+notarized yet — on first launch, right-click → **Open** → **Open**.
+FFmpeg compatibility: `brew install ffmpeg`.
+
 ## Requirements
 
-Windows 10 or 11 (64-bit). WebView2 is already included with Windows —
-nothing else to install. Details:
+Windows 10/11 (64-bit), a modern 64-bit Linux, or macOS 11+. Details:
 [Minimum System Requirements](Minimum-System-Requirements).
 
 ## Update
